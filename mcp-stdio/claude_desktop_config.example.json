@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "shared-calendar": {
+      "command": "node",
+      "args": ["C:/absolute/path/to/Project/mcp-stdio/server.mjs"],
+      "env": {
+        "CALENDAR_API_URL": "https://your-app.vercel.app/api/mcp",
+        "CALENDAR_API_KEY": "mcp_paste_your_key_from_the_connect_page"
+      }
+    }
+  }
+}
